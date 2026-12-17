@@ -1,0 +1,1547 @@
+{
+  "version": 1,
+  "characters": [
+    "santa",
+    "reindeer",
+    "snowman",
+    "elf",
+    "gingerbread"
+  ],
+  "views": [
+    "front",
+    "l34",
+    "r34",
+    "lprofile",
+    "rprofile",
+    "back"
+  ],
+  "expression_views": [
+    "front",
+    "l34",
+    "r34",
+    "lprofile",
+    "rprofile"
+  ],
+  "expressionless_views": [
+    "back"
+  ],
+  "mouth_states": [
+    "closed",
+    "half",
+    "open"
+  ],
+  "eye_states": [
+    "open",
+    "half",
+    "closed"
+  ],
+  "default_mouth": {
+    "santa": "half",
+    "reindeer": "half",
+    "snowman": "half",
+    "elf": "half",
+    "gingerbread": "closed"
+  },
+  "default_eye": {
+    "santa": "open",
+    "reindeer": "open",
+    "snowman": "open",
+    "elf": "open",
+    "gingerbread": "open"
+  },
+  "size": [
+    768,
+    768
+  ],
+  "filename_default": "mascot_<char>_<view>.png",
+  "filename_variant": "mascot_<char>_<view>__<mouth>_<eye>.png",
+  "assets": {
+    "santa/front/closed/open": "mascot_santa_front__closed_open.png",
+    "santa/front/closed/half": "mascot_santa_front__closed_half.png",
+    "santa/front/closed/closed": "mascot_santa_front__closed_closed.png",
+    "santa/front/half/open": "mascot_santa_front.png",
+    "santa/front/half/half": "mascot_santa_front__half_half.png",
+    "santa/front/half/closed": "mascot_santa_front__half_closed.png",
+    "santa/front/open/open": "mascot_santa_front__open_open.png",
+    "santa/front/open/half": "mascot_santa_front__open_half.png",
+    "santa/front/open/closed": "mascot_santa_front__open_closed.png",
+    "santa/l34/closed/open": "mascot_santa_l34__closed_open.png",
+    "santa/l34/closed/half": "mascot_santa_l34__closed_half.png",
+    "santa/l34/closed/closed": "mascot_santa_l34__closed_closed.png",
+    "santa/l34/half/open": "mascot_santa_l34.png",
+    "santa/l34/half/half": "mascot_santa_l34__half_half.png",
+    "santa/l34/half/closed": "mascot_santa_l34__half_closed.png",
+    "santa/l34/open/open": "mascot_santa_l34__open_open.png",
+    "santa/l34/open/half": "mascot_santa_l34__open_half.png",
+    "santa/l34/open/closed": "mascot_santa_l34__open_closed.png",
+    "santa/r34/closed/open": "mascot_santa_r34__closed_open.png",
+    "santa/r34/closed/half": "mascot_santa_r34__closed_half.png",
+    "santa/r34/closed/closed": "mascot_santa_r34__closed_closed.png",
+    "santa/r34/half/open": "mascot_santa_r34.png",
+    "santa/r34/half/half": "mascot_santa_r34__half_half.png",
+    "santa/r34/half/closed": "mascot_santa_r34__half_closed.png",
+    "santa/r34/open/open": "mascot_santa_r34__open_open.png",
+    "santa/r34/open/half": "mascot_santa_r34__open_half.png",
+    "santa/r34/open/closed": "mascot_santa_r34__open_closed.png",
+    "santa/lprofile/closed/open": "mascot_santa_lprofile__closed_open.png",
+    "santa/lprofile/closed/half": "mascot_santa_lprofile__closed_half.png",
+    "santa/lprofile/closed/closed": "mascot_santa_lprofile__closed_closed.png",
+    "santa/lprofile/half/open": "mascot_santa_lprofile.png",
+    "santa/lprofile/half/half": "mascot_santa_lprofile__half_half.png",
+    "santa/lprofile/half/closed": "mascot_santa_lprofile__half_closed.png",
+    "santa/lprofile/open/open": "mascot_santa_lprofile__open_open.png",
+    "santa/lprofile/open/half": "mascot_santa_lprofile__open_half.png",
+    "santa/lprofile/open/closed": "mascot_santa_lprofile__open_closed.png",
+    "santa/rprofile/closed/open": "mascot_santa_rprofile__closed_open.png",
+    "santa/rprofile/closed/half": "mascot_santa_rprofile__closed_half.png",
+    "santa/rprofile/closed/closed": "mascot_santa_rprofile__closed_closed.png",
+    "santa/rprofile/half/open": "mascot_santa_rprofile.png",
+    "santa/rprofile/half/half": "mascot_santa_rprofile__half_half.png",
+    "santa/rprofile/half/closed": "mascot_santa_rprofile__half_closed.png",
+    "santa/rprofile/open/open": "mascot_santa_rprofile__open_open.png",
+    "santa/rprofile/open/half": "mascot_santa_rprofile__open_half.png",
+    "santa/rprofile/open/closed": "mascot_santa_rprofile__open_closed.png",
+    "santa/back/closed/open": "mascot_santa_back.png",
+    "santa/back/closed/half": "mascot_santa_back.png",
+    "santa/back/closed/closed": "mascot_santa_back.png",
+    "santa/back/half/open": "mascot_santa_back.png",
+    "santa/back/half/half": "mascot_santa_back.png",
+    "santa/back/half/closed": "mascot_santa_back.png",
+    "santa/back/open/open": "mascot_santa_back.png",
+    "santa/back/open/half": "mascot_santa_back.png",
+    "santa/back/open/closed": "mascot_santa_back.png",
+    "reindeer/front/closed/open": "mascot_reindeer_front__closed_open.png",
+    "reindeer/front/closed/half": "mascot_reindeer_front__closed_half.png",
+    "reindeer/front/closed/closed": "mascot_reindeer_front__closed_closed.png",
+    "reindeer/front/half/open": "mascot_reindeer_front.png",
+    "reindeer/front/half/half": "mascot_reindeer_front__half_half.png",
+    "reindeer/front/half/closed": "mascot_reindeer_front__half_closed.png",
+    "reindeer/front/open/open": "mascot_reindeer_front__open_open.png",
+    "reindeer/front/open/half": "mascot_reindeer_front__open_half.png",
+    "reindeer/front/open/closed": "mascot_reindeer_front__open_closed.png",
+    "reindeer/l34/closed/open": "mascot_reindeer_l34__closed_open.png",
+    "reindeer/l34/closed/half": "mascot_reindeer_l34__closed_half.png",
+    "reindeer/l34/closed/closed": "mascot_reindeer_l34__closed_closed.png",
+    "reindeer/l34/half/open": "mascot_reindeer_l34.png",
+    "reindeer/l34/half/half": "mascot_reindeer_l34__half_half.png",
+    "reindeer/l34/half/closed": "mascot_reindeer_l34__half_closed.png",
+    "reindeer/l34/open/open": "mascot_reindeer_l34__open_open.png",
+    "reindeer/l34/open/half": "mascot_reindeer_l34__open_half.png",
+    "reindeer/l34/open/closed": "mascot_reindeer_l34__open_closed.png",
+    "reindeer/r34/closed/open": "mascot_reindeer_r34__closed_open.png",
+    "reindeer/r34/closed/half": "mascot_reindeer_r34__closed_half.png",
+    "reindeer/r34/closed/closed": "mascot_reindeer_r34__closed_closed.png",
+    "reindeer/r34/half/open": "mascot_reindeer_r34.png",
+    "reindeer/r34/half/half": "mascot_reindeer_r34__half_half.png",
+    "reindeer/r34/half/closed": "mascot_reindeer_r34__half_closed.png",
+    "reindeer/r34/open/open": "mascot_reindeer_r34__open_open.png",
+    "reindeer/r34/open/half": "mascot_reindeer_r34__open_half.png",
+    "reindeer/r34/open/closed": "mascot_reindeer_r34__open_closed.png",
+    "reindeer/lprofile/closed/open": "mascot_reindeer_lprofile__closed_open.png",
+    "reindeer/lprofile/closed/half": "mascot_reindeer_lprofile__closed_half.png",
+    "reindeer/lprofile/closed/closed": "mascot_reindeer_lprofile__closed_closed.png",
+    "reindeer/lprofile/half/open": "mascot_reindeer_lprofile.png",
+    "reindeer/lprofile/half/half": "mascot_reindeer_lprofile__half_half.png",
+    "reindeer/lprofile/half/closed": "mascot_reindeer_lprofile__half_closed.png",
+    "reindeer/lprofile/open/open": "mascot_reindeer_lprofile__open_open.png",
+    "reindeer/lprofile/open/half": "mascot_reindeer_lprofile__open_half.png",
+    "reindeer/lprofile/open/closed": "mascot_reindeer_lprofile__open_closed.png",
+    "reindeer/rprofile/closed/open": "mascot_reindeer_rprofile__closed_open.png",
+    "reindeer/rprofile/closed/half": "mascot_reindeer_rprofile__closed_half.png",
+    "reindeer/rprofile/closed/closed": "mascot_reindeer_rprofile__closed_closed.png",
+    "reindeer/rprofile/half/open": "mascot_reindeer_rprofile.png",
+    "reindeer/rprofile/half/half": "mascot_reindeer_rprofile__half_half.png",
+    "reindeer/rprofile/half/closed": "mascot_reindeer_rprofile__half_closed.png",
+    "reindeer/rprofile/open/open": "mascot_reindeer_rprofile__open_open.png",
+    "reindeer/rprofile/open/half": "mascot_reindeer_rprofile__open_half.png",
+    "reindeer/rprofile/open/closed": "mascot_reindeer_rprofile__open_closed.png",
+    "reindeer/back/closed/open": "mascot_reindeer_back.png",
+    "reindeer/back/closed/half": "mascot_reindeer_back.png",
+    "reindeer/back/closed/closed": "mascot_reindeer_back.png",
+    "reindeer/back/half/open": "mascot_reindeer_back.png",
+    "reindeer/back/half/half": "mascot_reindeer_back.png",
+    "reindeer/back/half/closed": "mascot_reindeer_back.png",
+    "reindeer/back/open/open": "mascot_reindeer_back.png",
+    "reindeer/back/open/half": "mascot_reindeer_back.png",
+    "reindeer/back/open/closed": "mascot_reindeer_back.png",
+    "snowman/front/closed/open": "mascot_snowman_front__closed_open.png",
+    "snowman/front/closed/half": "mascot_snowman_front__closed_half.png",
+    "snowman/front/closed/closed": "mascot_snowman_front__closed_closed.png",
+    "snowman/front/half/open": "mascot_snowman_front.png",
+    "snowman/front/half/half": "mascot_snowman_front__half_half.png",
+    "snowman/front/half/closed": "mascot_snowman_front__half_closed.png",
+    "snowman/front/open/open": "mascot_snowman_front__open_open.png",
+    "snowman/front/open/half": "mascot_snowman_front__open_half.png",
+    "snowman/front/open/closed": "mascot_snowman_front__open_closed.png",
+    "snowman/l34/closed/open": "mascot_snowman_l34__closed_open.png",
+    "snowman/l34/closed/half": "mascot_snowman_l34__closed_half.png",
+    "snowman/l34/closed/closed": "mascot_snowman_l34__closed_closed.png",
+    "snowman/l34/half/open": "mascot_snowman_l34.png",
+    "snowman/l34/half/half": "mascot_snowman_l34__half_half.png",
+    "snowman/l34/half/closed": "mascot_snowman_l34__half_closed.png",
+    "snowman/l34/open/open": "mascot_snowman_l34__open_open.png",
+    "snowman/l34/open/half": "mascot_snowman_l34__open_half.png",
+    "snowman/l34/open/closed": "mascot_snowman_l34__open_closed.png",
+    "snowman/r34/closed/open": "mascot_snowman_r34__closed_open.png",
+    "snowman/r34/closed/half": "mascot_snowman_r34__closed_half.png",
+    "snowman/r34/closed/closed": "mascot_snowman_r34__closed_closed.png",
+    "snowman/r34/half/open": "mascot_snowman_r34.png",
+    "snowman/r34/half/half": "mascot_snowman_r34__half_half.png",
+    "snowman/r34/half/closed": "mascot_snowman_r34__half_closed.png",
+    "snowman/r34/open/open": "mascot_snowman_r34__open_open.png",
+    "snowman/r34/open/half": "mascot_snowman_r34__open_half.png",
+    "snowman/r34/open/closed": "mascot_snowman_r34__open_closed.png",
+    "snowman/lprofile/closed/open": "mascot_snowman_lprofile__closed_open.png",
+    "snowman/lprofile/closed/half": "mascot_snowman_lprofile__closed_half.png",
+    "snowman/lprofile/closed/closed": "mascot_snowman_lprofile__closed_closed.png",
+    "snowman/lprofile/half/open": "mascot_snowman_lprofile.png",
+    "snowman/lprofile/half/half": "mascot_snowman_lprofile__half_half.png",
+    "snowman/lprofile/half/closed": "mascot_snowman_lprofile__half_closed.png",
+    "snowman/lprofile/open/open": "mascot_snowman_lprofile__open_open.png",
+    "snowman/lprofile/open/half": "mascot_snowman_lprofile__open_half.png",
+    "snowman/lprofile/open/closed": "mascot_snowman_lprofile__open_closed.png",
+    "snowman/rprofile/closed/open": "mascot_snowman_rprofile__closed_open.png",
+    "snowman/rprofile/closed/half": "mascot_snowman_rprofile__closed_half.png",
+    "snowman/rprofile/closed/closed": "mascot_snowman_rprofile__closed_closed.png",
+    "snowman/rprofile/half/open": "mascot_snowman_rprofile.png",
+    "snowman/rprofile/half/half": "mascot_snowman_rprofile__half_half.png",
+    "snowman/rprofile/half/closed": "mascot_snowman_rprofile__half_closed.png",
+    "snowman/rprofile/open/open": "mascot_snowman_rprofile__open_open.png",
+    "snowman/rprofile/open/half": "mascot_snowman_rprofile__open_half.png",
+    "snowman/rprofile/open/closed": "mascot_snowman_rprofile__open_closed.png",
+    "snowman/back/closed/open": "mascot_snowman_back.png",
+    "snowman/back/closed/half": "mascot_snowman_back.png",
+    "snowman/back/closed/closed": "mascot_snowman_back.png",
+    "snowman/back/half/open": "mascot_snowman_back.png",
+    "snowman/back/half/half": "mascot_snowman_back.png",
+    "snowman/back/half/closed": "mascot_snowman_back.png",
+    "snowman/back/open/open": "mascot_snowman_back.png",
+    "snowman/back/open/half": "mascot_snowman_back.png",
+    "snowman/back/open/closed": "mascot_snowman_back.png",
+    "elf/front/closed/open": "mascot_elf_front__closed_open.png",
+    "elf/front/closed/half": "mascot_elf_front__closed_half.png",
+    "elf/front/closed/closed": "mascot_elf_front__closed_closed.png",
+    "elf/front/half/open": "mascot_elf_front.png",
+    "elf/front/half/half": "mascot_elf_front__half_half.png",
+    "elf/front/half/closed": "mascot_elf_front__half_closed.png",
+    "elf/front/open/open": "mascot_elf_front__open_open.png",
+    "elf/front/open/half": "mascot_elf_front__open_half.png",
+    "elf/front/open/closed": "mascot_elf_front__open_closed.png",
+    "elf/l34/closed/open": "mascot_elf_l34__closed_open.png",
+    "elf/l34/closed/half": "mascot_elf_l34__closed_half.png",
+    "elf/l34/closed/closed": "mascot_elf_l34__closed_closed.png",
+    "elf/l34/half/open": "mascot_elf_l34.png",
+    "elf/l34/half/half": "mascot_elf_l34__half_half.png",
+    "elf/l34/half/closed": "mascot_elf_l34__half_closed.png",
+    "elf/l34/open/open": "mascot_elf_l34__open_open.png",
+    "elf/l34/open/half": "mascot_elf_l34__open_half.png",
+    "elf/l34/open/closed": "mascot_elf_l34__open_closed.png",
+    "elf/r34/closed/open": "mascot_elf_r34__closed_open.png",
+    "elf/r34/closed/half": "mascot_elf_r34__closed_half.png",
+    "elf/r34/closed/closed": "mascot_elf_r34__closed_closed.png",
+    "elf/r34/half/open": "mascot_elf_r34.png",
+    "elf/r34/half/half": "mascot_elf_r34__half_half.png",
+    "elf/r34/half/closed": "mascot_elf_r34__half_closed.png",
+    "elf/r34/open/open": "mascot_elf_r34__open_open.png",
+    "elf/r34/open/half": "mascot_elf_r34__open_half.png",
+    "elf/r34/open/closed": "mascot_elf_r34__open_closed.png",
+    "elf/lprofile/closed/open": "mascot_elf_lprofile__closed_open.png",
+    "elf/lprofile/closed/half": "mascot_elf_lprofile__closed_half.png",
+    "elf/lprofile/closed/closed": "mascot_elf_lprofile__closed_closed.png",
+    "elf/lprofile/half/open": "mascot_elf_lprofile.png",
+    "elf/lprofile/half/half": "mascot_elf_lprofile__half_half.png",
+    "elf/lprofile/half/closed": "mascot_elf_lprofile__half_closed.png",
+    "elf/lprofile/open/open": "mascot_elf_lprofile__open_open.png",
+    "elf/lprofile/open/half": "mascot_elf_lprofile__open_half.png",
+    "elf/lprofile/open/closed": "mascot_elf_lprofile__open_closed.png",
+    "elf/rprofile/closed/open": "mascot_elf_rprofile__closed_open.png",
+    "elf/rprofile/closed/half": "mascot_elf_rprofile__closed_half.png",
+    "elf/rprofile/closed/closed": "mascot_elf_rprofile__closed_closed.png",
+    "elf/rprofile/half/open": "mascot_elf_rprofile.png",
+    "elf/rprofile/half/half": "mascot_elf_rprofile__half_half.png",
+    "elf/rprofile/half/closed": "mascot_elf_rprofile__half_closed.png",
+    "elf/rprofile/open/open": "mascot_elf_rprofile__open_open.png",
+    "elf/rprofile/open/half": "mascot_elf_rprofile__open_half.png",
+    "elf/rprofile/open/closed": "mascot_elf_rprofile__open_closed.png",
+    "elf/back/closed/open": "mascot_elf_back.png",
+    "elf/back/closed/half": "mascot_elf_back.png",
+    "elf/back/closed/closed": "mascot_elf_back.png",
+    "elf/back/half/open": "mascot_elf_back.png",
+    "elf/back/half/half": "mascot_elf_back.png",
+    "elf/back/half/closed": "mascot_elf_back.png",
+    "elf/back/open/open": "mascot_elf_back.png",
+    "elf/back/open/half": "mascot_elf_back.png",
+    "elf/back/open/closed": "mascot_elf_back.png",
+    "gingerbread/front/closed/open": "mascot_gingerbread_front.png",
+    "gingerbread/front/closed/half": "mascot_gingerbread_front__closed_half.png",
+    "gingerbread/front/closed/closed": "mascot_gingerbread_front__closed_closed.png",
+    "gingerbread/front/half/open": "mascot_gingerbread_front__half_open.png",
+    "gingerbread/front/half/half": "mascot_gingerbread_front__half_half.png",
+    "gingerbread/front/half/closed": "mascot_gingerbread_front__half_closed.png",
+    "gingerbread/front/open/open": "mascot_gingerbread_front__open_open.png",
+    "gingerbread/front/open/half": "mascot_gingerbread_front__open_half.png",
+    "gingerbread/front/open/closed": "mascot_gingerbread_front__open_closed.png",
+    "gingerbread/l34/closed/open": "mascot_gingerbread_l34.png",
+    "gingerbread/l34/closed/half": "mascot_gingerbread_l34__closed_half.png",
+    "gingerbread/l34/closed/closed": "mascot_gingerbread_l34__closed_closed.png",
+    "gingerbread/l34/half/open": "mascot_gingerbread_l34__half_open.png",
+    "gingerbread/l34/half/half": "mascot_gingerbread_l34__half_half.png",
+    "gingerbread/l34/half/closed": "mascot_gingerbread_l34__half_closed.png",
+    "gingerbread/l34/open/open": "mascot_gingerbread_l34__open_open.png",
+    "gingerbread/l34/open/half": "mascot_gingerbread_l34__open_half.png",
+    "gingerbread/l34/open/closed": "mascot_gingerbread_l34__open_closed.png",
+    "gingerbread/r34/closed/open": "mascot_gingerbread_r34.png",
+    "gingerbread/r34/closed/half": "mascot_gingerbread_r34__closed_half.png",
+    "gingerbread/r34/closed/closed": "mascot_gingerbread_r34__closed_closed.png",
+    "gingerbread/r34/half/open": "mascot_gingerbread_r34__half_open.png",
+    "gingerbread/r34/half/half": "mascot_gingerbread_r34__half_half.png",
+    "gingerbread/r34/half/closed": "mascot_gingerbread_r34__half_closed.png",
+    "gingerbread/r34/open/open": "mascot_gingerbread_r34__open_open.png",
+    "gingerbread/r34/open/half": "mascot_gingerbread_r34__open_half.png",
+    "gingerbread/r34/open/closed": "mascot_gingerbread_r34__open_closed.png",
+    "gingerbread/lprofile/closed/open": "mascot_gingerbread_lprofile.png",
+    "gingerbread/lprofile/closed/half": "mascot_gingerbread_lprofile__closed_half.png",
+    "gingerbread/lprofile/closed/closed": "mascot_gingerbread_lprofile__closed_closed.png",
+    "gingerbread/lprofile/half/open": "mascot_gingerbread_lprofile__half_open.png",
+    "gingerbread/lprofile/half/half": "mascot_gingerbread_lprofile__half_half.png",
+    "gingerbread/lprofile/half/closed": "mascot_gingerbread_lprofile__half_closed.png",
+    "gingerbread/lprofile/open/open": "mascot_gingerbread_lprofile__open_open.png",
+    "gingerbread/lprofile/open/half": "mascot_gingerbread_lprofile__open_half.png",
+    "gingerbread/lprofile/open/closed": "mascot_gingerbread_lprofile__open_closed.png",
+    "gingerbread/rprofile/closed/open": "mascot_gingerbread_rprofile.png",
+    "gingerbread/rprofile/closed/half": "mascot_gingerbread_rprofile__closed_half.png",
+    "gingerbread/rprofile/closed/closed": "mascot_gingerbread_rprofile__closed_closed.png",
+    "gingerbread/rprofile/half/open": "mascot_gingerbread_rprofile__half_open.png",
+    "gingerbread/rprofile/half/half": "mascot_gingerbread_rprofile__half_half.png",
+    "gingerbread/rprofile/half/closed": "mascot_gingerbread_rprofile__half_closed.png",
+    "gingerbread/rprofile/open/open": "mascot_gingerbread_rprofile__open_open.png",
+    "gingerbread/rprofile/open/half": "mascot_gingerbread_rprofile__open_half.png",
+    "gingerbread/rprofile/open/closed": "mascot_gingerbread_rprofile__open_closed.png",
+    "gingerbread/back/closed/open": "mascot_gingerbread_back.png",
+    "gingerbread/back/closed/half": "mascot_gingerbread_back.png",
+    "gingerbread/back/closed/closed": "mascot_gingerbread_back.png",
+    "gingerbread/back/half/open": "mascot_gingerbread_back.png",
+    "gingerbread/back/half/half": "mascot_gingerbread_back.png",
+    "gingerbread/back/half/closed": "mascot_gingerbread_back.png",
+    "gingerbread/back/open/open": "mascot_gingerbread_back.png",
+    "gingerbread/back/open/half": "mascot_gingerbread_back.png",
+    "gingerbread/back/open/closed": "mascot_gingerbread_back.png"
+  },
+  "features": {
+    "santa/front": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            296,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -4,
+          "rect": [
+            249.6,
+            276.7,
+            342.4,
+            383.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            472,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 4,
+          "rect": [
+            425.6,
+            276.7,
+            518.4,
+            383.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          484
+        ],
+        "rx": 90.0,
+        "ry": 54.0,
+        "rect": [
+          294,
+          430,
+          474,
+          538
+        ]
+      }
+    },
+    "santa/l34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            296,
+            330
+          ],
+          "rx": 40.8,
+          "ry": 53.4,
+          "tilt": -4,
+          "rect": [
+            255.1,
+            276.7,
+            336.9,
+            383.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            472,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 4,
+          "rect": [
+            425.6,
+            276.7,
+            518.4,
+            383.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          484
+        ],
+        "rx": 90.0,
+        "ry": 54.0,
+        "rect": [
+          294,
+          430,
+          474,
+          538
+        ]
+      }
+    },
+    "santa/r34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            296,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -4,
+          "rect": [
+            249.6,
+            276.7,
+            342.4,
+            383.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            472,
+            330
+          ],
+          "rx": 40.8,
+          "ry": 53.4,
+          "tilt": 4,
+          "rect": [
+            431.1,
+            276.7,
+            512.9,
+            383.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          484
+        ],
+        "rx": 90.0,
+        "ry": 54.0,
+        "rect": [
+          294,
+          430,
+          474,
+          538
+        ]
+      }
+    },
+    "santa/lprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            296,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -4,
+          "rect": [
+            249.6,
+            276.7,
+            342.4,
+            383.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          484
+        ],
+        "rx": 90.0,
+        "ry": 54.0,
+        "rect": [
+          294,
+          430,
+          474,
+          538
+        ]
+      }
+    },
+    "santa/rprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            472,
+            330
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 4,
+          "rect": [
+            425.6,
+            276.7,
+            518.4,
+            383.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          484
+        ],
+        "rx": 90.0,
+        "ry": 54.0,
+        "rect": [
+          294,
+          430,
+          474,
+          538
+        ]
+      }
+    },
+    "reindeer/front": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            286,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": -5,
+          "rect": [
+            234.9,
+            274.0,
+            337.1,
+            390.0
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            482,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": 5,
+          "rect": [
+            430.9,
+            274.0,
+            533.1,
+            390.0
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 82.0,
+        "ry": 52.0,
+        "rect": [
+          302,
+          450,
+          466,
+          554
+        ]
+      }
+    },
+    "reindeer/l34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            286,
+            332
+          ],
+          "rx": 44.9,
+          "ry": 58.0,
+          "tilt": -5,
+          "rect": [
+            241.0,
+            274.1,
+            331.0,
+            389.9
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            482,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": 5,
+          "rect": [
+            430.9,
+            274.0,
+            533.1,
+            390.0
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 82.0,
+        "ry": 52.0,
+        "rect": [
+          302,
+          450,
+          466,
+          554
+        ]
+      }
+    },
+    "reindeer/r34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            286,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": -5,
+          "rect": [
+            234.9,
+            274.0,
+            337.1,
+            390.0
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            482,
+            332
+          ],
+          "rx": 44.9,
+          "ry": 58.0,
+          "tilt": 5,
+          "rect": [
+            437.0,
+            274.1,
+            527.0,
+            389.9
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 82.0,
+        "ry": 52.0,
+        "rect": [
+          302,
+          450,
+          466,
+          554
+        ]
+      }
+    },
+    "reindeer/lprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            286,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": -5,
+          "rect": [
+            234.9,
+            274.0,
+            337.1,
+            390.0
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 82.0,
+        "ry": 52.0,
+        "rect": [
+          302,
+          450,
+          466,
+          554
+        ]
+      }
+    },
+    "reindeer/rprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            482,
+            332
+          ],
+          "rx": 51.0,
+          "ry": 58.0,
+          "tilt": 5,
+          "rect": [
+            430.9,
+            274.0,
+            533.1,
+            390.0
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 82.0,
+        "ry": 52.0,
+        "rect": [
+          302,
+          450,
+          466,
+          554
+        ]
+      }
+    },
+    "snowman/front": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -3,
+          "rect": [
+            245.6,
+            310.7,
+            338.4,
+            417.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 3,
+          "rect": [
+            429.6,
+            310.7,
+            522.4,
+            417.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          524
+        ],
+        "rx": 104.0,
+        "ry": 54.0,
+        "rect": [
+          280,
+          470,
+          488,
+          578
+        ]
+      }
+    },
+    "snowman/l34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            364
+          ],
+          "rx": 39.9,
+          "ry": 53.4,
+          "tilt": -3,
+          "rect": [
+            252.1,
+            310.7,
+            331.9,
+            417.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 3,
+          "rect": [
+            429.6,
+            310.7,
+            522.4,
+            417.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          524
+        ],
+        "rx": 104.0,
+        "ry": 54.0,
+        "rect": [
+          280,
+          470,
+          488,
+          578
+        ]
+      }
+    },
+    "snowman/r34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -3,
+          "rect": [
+            245.6,
+            310.7,
+            338.4,
+            417.3
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            364
+          ],
+          "rx": 39.9,
+          "ry": 53.4,
+          "tilt": 3,
+          "rect": [
+            436.1,
+            310.7,
+            515.9,
+            417.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          524
+        ],
+        "rx": 104.0,
+        "ry": 54.0,
+        "rect": [
+          280,
+          470,
+          488,
+          578
+        ]
+      }
+    },
+    "snowman/lprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": -3,
+          "rect": [
+            245.6,
+            310.7,
+            338.4,
+            417.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          524
+        ],
+        "rx": 104.0,
+        "ry": 54.0,
+        "rect": [
+          280,
+          470,
+          488,
+          578
+        ]
+      }
+    },
+    "snowman/rprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            364
+          ],
+          "rx": 46.4,
+          "ry": 53.4,
+          "tilt": 3,
+          "rect": [
+            429.6,
+            310.7,
+            522.4,
+            417.3
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          524
+        ],
+        "rx": 104.0,
+        "ry": 54.0,
+        "rect": [
+          280,
+          470,
+          488,
+          578
+        ]
+      }
+    },
+    "elf/front": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            294,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": -4,
+          "rect": [
+            245.2,
+            310.4,
+            342.8,
+            421.6
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            474,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": 4,
+          "rect": [
+            425.2,
+            310.4,
+            522.8,
+            421.6
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          494
+        ],
+        "rx": 98.0,
+        "ry": 52.0,
+        "rect": [
+          286,
+          442,
+          482,
+          546
+        ]
+      }
+    },
+    "elf/l34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            294,
+            366
+          ],
+          "rx": 42.4,
+          "ry": 55.7,
+          "tilt": -4,
+          "rect": [
+            251.5,
+            310.4,
+            336.5,
+            421.6
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            474,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": 4,
+          "rect": [
+            425.2,
+            310.4,
+            522.8,
+            421.6
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          494
+        ],
+        "rx": 98.0,
+        "ry": 52.0,
+        "rect": [
+          286,
+          442,
+          482,
+          546
+        ]
+      }
+    },
+    "elf/r34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            294,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": -4,
+          "rect": [
+            245.2,
+            310.4,
+            342.8,
+            421.6
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            474,
+            366
+          ],
+          "rx": 42.4,
+          "ry": 55.7,
+          "tilt": 4,
+          "rect": [
+            431.5,
+            310.4,
+            516.5,
+            421.6
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          494
+        ],
+        "rx": 98.0,
+        "ry": 52.0,
+        "rect": [
+          286,
+          442,
+          482,
+          546
+        ]
+      }
+    },
+    "elf/lprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            294,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": -4,
+          "rect": [
+            245.2,
+            310.4,
+            342.8,
+            421.6
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          494
+        ],
+        "rx": 98.0,
+        "ry": 52.0,
+        "rect": [
+          286,
+          442,
+          482,
+          546
+        ]
+      }
+    },
+    "elf/rprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            474,
+            366
+          ],
+          "rx": 48.7,
+          "ry": 55.7,
+          "tilt": 4,
+          "rect": [
+            425.2,
+            310.4,
+            522.8,
+            421.6
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          494
+        ],
+        "rx": 98.0,
+        "ry": 52.0,
+        "rect": [
+          286,
+          442,
+          482,
+          546
+        ]
+      }
+    },
+    "gingerbread/front": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": -4,
+          "rect": [
+            250.2,
+            313.3,
+            333.8,
+            410.7
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": 4,
+          "rect": [
+            434.2,
+            313.3,
+            517.8,
+            410.7
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 88.0,
+        "ry": 50.0,
+        "rect": [
+          296,
+          452,
+          472,
+          552
+        ]
+      }
+    },
+    "gingerbread/l34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            362
+          ],
+          "rx": 36.7,
+          "ry": 48.7,
+          "tilt": -4,
+          "rect": [
+            255.2,
+            313.3,
+            328.8,
+            410.7
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": 4,
+          "rect": [
+            434.2,
+            313.3,
+            517.8,
+            410.7
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 88.0,
+        "ry": 50.0,
+        "rect": [
+          296,
+          452,
+          472,
+          552
+        ]
+      }
+    },
+    "gingerbread/r34": {
+      "eyes": [
+        {
+          "id": "left",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": -4,
+          "rect": [
+            250.2,
+            313.3,
+            333.8,
+            410.7
+          ]
+        },
+        {
+          "id": "right",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            362
+          ],
+          "rx": 36.7,
+          "ry": 48.7,
+          "tilt": 4,
+          "rect": [
+            439.2,
+            313.3,
+            512.8,
+            410.7
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 88.0,
+        "ry": 50.0,
+        "rect": [
+          296,
+          452,
+          472,
+          552
+        ]
+      }
+    },
+    "gingerbread/lprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "left",
+          "shape": "ellipse",
+          "center": [
+            292,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": -4,
+          "rect": [
+            250.2,
+            313.3,
+            333.8,
+            410.7
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 88.0,
+        "ry": 50.0,
+        "rect": [
+          296,
+          452,
+          472,
+          552
+        ]
+      }
+    },
+    "gingerbread/rprofile": {
+      "eyes": [
+        {
+          "id": "near",
+          "side": "right",
+          "shape": "ellipse",
+          "center": [
+            476,
+            362
+          ],
+          "rx": 41.8,
+          "ry": 48.7,
+          "tilt": 4,
+          "rect": [
+            434.2,
+            313.3,
+            517.8,
+            410.7
+          ]
+        }
+      ],
+      "mouth": {
+        "shape": "ellipse",
+        "center": [
+          384,
+          502
+        ],
+        "rx": 88.0,
+        "ry": 50.0,
+        "rect": [
+          296,
+          452,
+          472,
+          552
+        ]
+      }
+    },
+    "santa/back": {
+      "eyes": [],
+      "mouth": null
+    },
+    "reindeer/back": {
+      "eyes": [],
+      "mouth": null
+    },
+    "snowman/back": {
+      "eyes": [],
+      "mouth": null
+    },
+    "elf/back": {
+      "eyes": [],
+      "mouth": null
+    },
+    "gingerbread/back": {
+      "eyes": [],
+      "mouth": null
+    }
+  }
+}

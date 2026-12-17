@@ -1,0 +1,911 @@
+{
+  "hat.png": {
+    "size": [
+      766,
+      800
+    ],
+    "anchors": {
+      "brim_left": [
+        8.0,
+        280.0
+      ],
+      "brim_right": [
+        550.0,
+        615.0
+      ],
+      "tip": [
+        658.0,
+        736.3
+      ],
+      "brim_span": 694.0
+    }
+  },
+  "jacket.png": {
+    "size": [
+      429,
+      667
+    ],
+    "anchors": {
+      "left_shoulder": [
+        428.0,
+        60.0
+      ],
+      "right_shoulder": [
+        0.0,
+        59.0
+      ],
+      "right_hip": [
+        3.0,
+        587.0
+      ],
+      "left_hip": [
+        425.0,
+        587.0
+      ]
+    }
+  },
+  "sleeve.png": {
+    "size": [
+      179,
+      480
+    ],
+    "anchors": {
+      "shoulder": [
+        115.4,
+        38.0
+      ],
+      "elbow": [
+        61.1,
+        240.0
+      ],
+      "wrist": [
+        67.9,
+        451.0
+      ],
+      "width_at_shoulder": 107.0,
+      "width_at_elbow": 111.0,
+      "width_at_wrist": 91.0
+    }
+  },
+  "scarf.png": {
+    "size": [
+      753,
+      661
+    ],
+    "anchors": {
+      "neck_top": [
+        212.0,
+        2.0
+      ],
+      "tail_bottom": [
+        344.2,
+        658.0
+      ]
+    }
+  },
+  "leg.png": {
+    "size": [
+      240,
+      632
+    ],
+    "anchors": {
+      "hip": [
+        119.5,
+        26.0
+      ],
+      "knee": [
+        119.5,
+        314.0
+      ],
+      "ankle": [
+        122.5,
+        588.0
+      ],
+      "width_at_hip": 152.0,
+      "width_at_knee": 118.0,
+      "width_at_ankle": 102.0
+    }
+  },
+  "boot.png": {
+    "size": [
+      262,
+      190
+    ],
+    "anchors": {
+      "ankle": [
+        108.5,
+        19.0
+      ],
+      "toe": [
+        256.0,
+        162.5
+      ],
+      "heel": [
+        30.0,
+        165.6
+      ],
+      "width_at_ankle": 112.0,
+      "length": 226.0
+    }
+  },
+  "mascot_santa_front.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        330.0
+      ],
+      "chin_point": [
+        384.0,
+        650.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        18.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_santa_l34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        330.0
+      ],
+      "chin_point": [
+        352.8,
+        650.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        18.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_santa_r34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        330.0
+      ],
+      "chin_point": [
+        415.2,
+        650.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        18.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_santa_back.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        320.0
+      ],
+      "chin_point": [
+        384.0,
+        588.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        30.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_reindeer_front.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        332.0
+      ],
+      "chin_point": [
+        384.0,
+        622.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        96.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_reindeer_l34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        332.0
+      ],
+      "chin_point": [
+        321.6,
+        622.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        96.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_reindeer_r34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        332.0
+      ],
+      "chin_point": [
+        446.4,
+        622.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        96.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_reindeer_back.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        344.0
+      ],
+      "chin_point": [
+        384.0,
+        620.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        88.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_snowman_front.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        364.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 330.0,
+      "crown": [
+        384.0,
+        -38.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_snowman_l34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        364.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 330.0,
+      "crown": [
+        384.0,
+        -38.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_snowman_r34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        364.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 330.0,
+      "crown": [
+        384.0,
+        -38.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_snowman_back.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        372.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 320.0,
+      "crown": [
+        384.0,
+        394.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_elf_front.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        366.0
+      ],
+      "chin_point": [
+        384.0,
+        586.0
+      ],
+      "neck_width": 270.0,
+      "crown": [
+        384.0,
+        46.0
+      ],
+      "face_width": 448.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_elf_l34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        366.0
+      ],
+      "chin_point": [
+        384.0,
+        586.0
+      ],
+      "neck_width": 270.0,
+      "crown": [
+        384.0,
+        46.0
+      ],
+      "face_width": 448.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_elf_r34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        366.0
+      ],
+      "chin_point": [
+        384.0,
+        586.0
+      ],
+      "neck_width": 270.0,
+      "crown": [
+        384.0,
+        46.0
+      ],
+      "face_width": 448.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_elf_back.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        350.0
+      ],
+      "chin_point": [
+        384.0,
+        596.0
+      ],
+      "neck_width": 280.0,
+      "crown": [
+        384.0,
+        40.0
+      ],
+      "face_width": 470.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_gingerbread_front.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        362.0
+      ],
+      "chin_point": [
+        384.0,
+        618.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        136.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  },
+  "mascot_gingerbread_l34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        362.0
+      ],
+      "chin_point": [
+        384.0,
+        618.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        136.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  },
+  "mascot_gingerbread_r34.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        362.0
+      ],
+      "chin_point": [
+        384.0,
+        618.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        136.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  },
+  "mascot_gingerbread_back.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        348.0
+      ],
+      "chin_point": [
+        384.0,
+        624.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        150.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  },
+  "mascot_santa_lprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        330.0
+      ],
+      "chin_point": [
+        344.4,
+        650.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        18.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_santa_rprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        330.0
+      ],
+      "chin_point": [
+        423.6,
+        650.0
+      ],
+      "neck_width": 300.0,
+      "crown": [
+        384.0,
+        18.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        352.0
+      ]
+    }
+  },
+  "mascot_reindeer_lprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        332.0
+      ],
+      "chin_point": [
+        304.8,
+        622.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        96.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_reindeer_rprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        332.0
+      ],
+      "chin_point": [
+        463.2,
+        622.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        96.0
+      ],
+      "face_width": 456.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_snowman_lprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        364.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 330.0,
+      "crown": [
+        384.0,
+        -38.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_snowman_rprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        364.0
+      ],
+      "chin_point": [
+        384.0,
+        612.0
+      ],
+      "neck_width": 330.0,
+      "crown": [
+        384.0,
+        -38.0
+      ],
+      "face_width": 472.0,
+      "face_center": [
+        384.0,
+        392.0
+      ]
+    }
+  },
+  "mascot_elf_lprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        366.0
+      ],
+      "chin_point": [
+        384.0,
+        586.0
+      ],
+      "neck_width": 270.0,
+      "crown": [
+        384.0,
+        46.0
+      ],
+      "face_width": 448.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_elf_rprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        366.0
+      ],
+      "chin_point": [
+        384.0,
+        586.0
+      ],
+      "neck_width": 270.0,
+      "crown": [
+        384.0,
+        46.0
+      ],
+      "face_width": 448.0,
+      "face_center": [
+        384.0,
+        372.0
+      ]
+    }
+  },
+  "mascot_gingerbread_lprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        362.0
+      ],
+      "chin_point": [
+        384.0,
+        618.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        136.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  },
+  "mascot_gingerbread_rprofile.png": {
+    "size": [
+      768,
+      768
+    ],
+    "anchors": {
+      "eye_line": [
+        384.0,
+        362.0
+      ],
+      "chin_point": [
+        384.0,
+        618.0
+      ],
+      "neck_width": 310.0,
+      "crown": [
+        384.0,
+        136.0
+      ],
+      "face_width": 464.0,
+      "face_center": [
+        384.0,
+        380.0
+      ]
+    }
+  }
+}
