@@ -1,0 +1,166 @@
+{
+  "wide_room_5p.png": {
+    "gt_boxes": [
+      [
+        61.96413040161133,
+        165.21014404296875,
+        237.81546020507812,
+        645.2101440429688
+      ],
+      [
+        280.4297180175781,
+        183.16534423828125,
+        578.7227172851562,
+        627.1653442382812
+      ],
+      [
+        524.5765991210938,
+        246.35317993164062,
+        885.2091064453125,
+        654.3531494140625
+      ],
+      [
+        792.7305297851562,
+        194.98992919921875,
+        1016.8285522460938,
+        404.22821044921875
+      ],
+      [
+        1029.3455810546875,
+        90.84652709960938,
+        1271.380859375,
+        518.8182373046875
+      ]
+    ],
+    "small_indices": [
+      3,
+      4
+    ],
+    "names": [
+      "standing_woman_dark.jpg",
+      "holding_phone_white_blouse.jpg",
+      "seated_laptop_front34.jpg",
+      "seated_laptop_back34.jpg",
+      "dim_bus_stop.jpg"
+    ],
+    "people": [
+      {
+        "name": "standing_woman_dark.jpg",
+        "small": false,
+        "heads_to_waist_640": 95.9
+      },
+      {
+        "name": "holding_phone_white_blouse.jpg",
+        "small": false,
+        "heads_to_waist_640": 166.6
+      },
+      {
+        "name": "seated_laptop_front34.jpg",
+        "small": false,
+        "heads_to_waist_640": 148.6
+      },
+      {
+        "name": "seated_laptop_back34.jpg",
+        "small": true,
+        "cx": 905,
+        "desk_top": 351.79168701171875,
+        "heads_to_waist_640": 75.2
+      },
+      {
+        "name": "dim_bus_stop.jpg",
+        "small": true,
+        "cx": 1150,
+        "desk_top": 260.5214538574219,
+        "heads_to_waist_640": 74.2
+      }
+    ]
+  },
+  "wide_room_6p.png": {
+    "gt_boxes": [
+      [
+        20.21976089477539,
+        146.7727813720703,
+        178.89784240722656,
+        632.7727661132812
+      ],
+      [
+        232.88766479492188,
+        163.18182373046875,
+        406.6383361816406,
+        637.1818237304688
+      ],
+      [
+        395.4297180175781,
+        178.16534423828125,
+        693.7227172851562,
+        622.1653442382812
+      ],
+      [
+        594.5288696289062,
+        257.34246826171875,
+        944.5967407226562,
+        653.3424682617188
+      ],
+      [
+        897.7305297851562,
+        199.98992919921875,
+        1121.82861328125,
+        409.22821044921875
+      ],
+      [
+        1069.3455810546875,
+        100.84652709960938,
+        1280.0,
+        528.8182373046875
+      ]
+    ],
+    "small_indices": [
+      4,
+      5
+    ],
+    "names": [
+      "standing_man_hoodie.jpg",
+      "standing_woman_dark.jpg",
+      "holding_phone_white_blouse.jpg",
+      "seated_laptop_front34.jpg",
+      "seated_laptop_back34.jpg",
+      "dim_bus_stop.jpg"
+    ],
+    "people": [
+      {
+        "name": "standing_man_hoodie.jpg",
+        "small": false,
+        "heads_to_waist_640": 86.1
+      },
+      {
+        "name": "standing_woman_dark.jpg",
+        "small": false,
+        "heads_to_waist_640": 94.7
+      },
+      {
+        "name": "holding_phone_white_blouse.jpg",
+        "small": false,
+        "heads_to_waist_640": 166.6
+      },
+      {
+        "name": "seated_laptop_front34.jpg",
+        "small": false,
+        "heads_to_waist_640": 144.1
+      },
+      {
+        "name": "seated_laptop_back34.jpg",
+        "small": true,
+        "cx": 1010,
+        "desk_top": 356.79168701171875,
+        "heads_to_waist_640": 75.2
+      },
+      {
+        "name": "dim_bus_stop.jpg",
+        "small": true,
+        "cx": 1190,
+        "desk_top": 270.5214538574219,
+        "heads_to_waist_640": 74.2
+      }
+    ]
+  }
+}

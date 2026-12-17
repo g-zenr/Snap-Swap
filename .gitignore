@@ -1,0 +1,16 @@
+# secrets and personal data - never commit
+.env
+*.env
+private/
+
+# downloaded models (see README for sources)
+models/
+
+# generated output
+__pycache__/
+*.pyc
+preview/*
+!preview/*.py
+!preview/TUNING.md
+testimg/cctv/
+testimg/r9/
